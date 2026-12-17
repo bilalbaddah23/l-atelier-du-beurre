@@ -1,50 +1,122 @@
 {
-  "brand": "L\u2019Atelier du Beurre",
+  "brand": "L’Atelier du Beurre",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=l-atelier-du-beurre",
+  "category": "Flavoured butters",
+  "tagline": "A better slice of toast",
+  "intro": "Try garlic confit on a warm baguette or save lemon and herb butter for a pan of vegetables.",
+  "about": "L’Atelier du Beurre makes flavoured butters: garlic confit, lemon and herbs, pesto, black olives, bacon and onion, and black truffle. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/butter-black-olives-150g-jar-l-atelier-du-beurre.jpeg",
+  "story": "/images/butter-garlic-confit-150g-jar-l-atelier-du-beurre.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Butter Black Olives (Jar) \u2013 L\u2019Atelier Du Beurre",
-      "url": "https://madebynaturelb.com/shop/butter-black-olives-150g-jar-l-atelier-du-beurre/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/12/WhatsApp-Image-2024-01-02-at-10.27.31-PM.jpeg",
-      "price": "11.50",
-      "file": "butter-black-olives-150g-jar-l-atelier-du-beurre.jpeg"
+      "id": "butter-black-olives-jar",
+      "name": "Butter Black Olives (Jar)",
+      "collection": "Savoury butters",
+      "audience": "Discover",
+      "family": "",
+      "description": "Butter Black Olives (Jar), from L’Atelier du Beurre. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 11.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/butter-black-olives-150g-jar-l-atelier-du-beurre.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/butter-black-olives-150g-jar-l-atelier-du-beurre/"
     },
     {
-      "title": "Butter Garlic Confit (Jar) \u2013 L\u2019Atelier Du Beurre",
-      "url": "https://madebynaturelb.com/shop/butter-garlic-confit-150g-jar-l-atelier-du-beurre/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/12/WhatsApp-Image-2024-01-02-at-10.27.32-PM-1.jpeg",
-      "price": "11.50",
-      "file": "butter-garlic-confit-150g-jar-l-atelier-du-beurre.jpeg"
+      "id": "butter-garlic-confit-jar",
+      "name": "Butter Garlic Confit (Jar)",
+      "collection": "Savoury butters",
+      "audience": "Discover",
+      "family": "",
+      "description": "Butter Garlic Confit (Jar), from L’Atelier du Beurre. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 11.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/butter-garlic-confit-150g-jar-l-atelier-du-beurre.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/butter-garlic-confit-150g-jar-l-atelier-du-beurre/"
     },
     {
-      "title": "Butter Lemon And Herbs (Jar) \u2013 L\u2019Atelier Du Beurre",
-      "url": "https://madebynaturelb.com/shop/butter-lemon-and-herbs-150g-jar-l-atelier-du-beurre/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/12/WhatsApp-Image-2024-01-02-at-10.27.33-PM.jpeg",
-      "price": "13.50",
-      "file": "butter-lemon-and-herbs-150g-jar-l-atelier-du-beurre.jpeg"
+      "id": "butter-lemon-and-herbs-jar",
+      "name": "Butter Lemon And Herbs (Jar)",
+      "collection": "Herb butters",
+      "audience": "Discover",
+      "family": "",
+      "description": "Butter Lemon And Herbs (Jar), from L’Atelier du Beurre. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 13.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/butter-lemon-and-herbs-150g-jar-l-atelier-du-beurre.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/butter-lemon-and-herbs-150g-jar-l-atelier-du-beurre/"
     },
     {
-      "title": "Butter Pesto (Jar) \u2013 L\u2019Atelier Du Beurre",
-      "url": "https://madebynaturelb.com/shop/butter-pesto-150g-jar-l-atelier-du-beurre/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/12/WhatsApp-Image-2024-01-02-at-10.27.34-PM.jpeg",
-      "price": "14.50",
-      "file": "butter-pesto-150g-jar-l-atelier-du-beurre.jpeg"
+      "id": "butter-pesto-jar",
+      "name": "Butter Pesto (Jar)",
+      "collection": "Herb butters",
+      "audience": "Discover",
+      "family": "",
+      "description": "Butter Pesto (Jar), from L’Atelier du Beurre. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 14.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/butter-pesto-150g-jar-l-atelier-du-beurre.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/butter-pesto-150g-jar-l-atelier-du-beurre/"
     },
     {
-      "title": "Butter Crispy Bacon And Caramelized Onion (Jar) \u2013 L\u2019Atelier Du Beurre",
-      "url": "https://madebynaturelb.com/shop/butter-crispy-bacon-and-caramelized-onion-150g-jar-l-atelier-du-beurre/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/12/WhatsApp-Image-2024-01-02-at-10.27.30-PM.jpeg",
-      "price": "14.50",
-      "file": "butter-crispy-bacon-and-caramelized-onion-150g-jar-l-atelier-du-beurre.jpeg"
+      "id": "butter-crispy-bacon-and-caramelized-onion-jar",
+      "name": "Butter Crispy Bacon And Caramelized Onion (Jar)",
+      "collection": "Savoury butters",
+      "audience": "Discover",
+      "family": "",
+      "description": "Butter Crispy Bacon And Caramelized Onion (Jar), from L’Atelier du Beurre. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 14.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/butter-crispy-bacon-and-caramelized-onion-150g-jar-l-atelier-du-beurre.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/butter-crispy-bacon-and-caramelized-onion-150g-jar-l-atelier-du-beurre/"
     },
     {
-      "title": "Butter Black Truffle (Jar) \u2013 L\u2019Atelier Du Beurre",
-      "url": "https://madebynaturelb.com/shop/butter-black-truffle-150g-jar-l-atelier-du-beurre/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/12/WhatsApp-Image-2024-01-02-at-10.27.32-PM.jpeg",
-      "price": "14.50",
-      "file": "butter-black-truffle-150g-jar-l-atelier-du-beurre.jpeg"
+      "id": "butter-black-truffle-jar",
+      "name": "Butter Black Truffle (Jar)",
+      "collection": "Truffle butter",
+      "audience": "Discover",
+      "family": "",
+      "description": "Butter Black Truffle (Jar), from L’Atelier du Beurre. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 14.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/butter-black-truffle-150g-jar-l-atelier-du-beurre.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/butter-black-truffle-150g-jar-l-atelier-du-beurre/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=l-atelier-du-beurre"
+  "services": [],
+  "branches": []
 }
